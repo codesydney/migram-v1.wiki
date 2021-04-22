@@ -1,0 +1,2 @@
+* Hussam when through the requirements specification document which can be found in this link -> https://drive.google.com/drive/folders/1fTruZhi7XA44nRxNDASurpCHShT7S8co?usp=sharing
+* It is expected to have some slack conversation about the requirements so we can proceed with next steps soon
