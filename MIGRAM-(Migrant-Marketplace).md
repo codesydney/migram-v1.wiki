@@ -10,8 +10,8 @@
 | 19/06/2021 | Login page is completed |
 
 # Project Status as of 19 September 2021
-| Epic | Status | Backend | Frontend | UX/UI | Beta Release Readiness |
-|:--:|:--|:--|:--|:--|:--|:--|
+| Epic | Backend | Frontend | UX/UI | Beta Release Readiness |
+|:--:|:--|:--|:--|:--|:--|
 | Epic 1: Customer Sign up/Sign in | 100% | 100% | 0% | 100% |
 | Epic 2: Service Provider Sign up/Sign in | 100% | 100% | 0% | 100% |  
 | Epic 3: Customer Job Posting | 100% | 100% | 0% | 100% |  
