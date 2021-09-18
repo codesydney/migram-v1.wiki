@@ -1,3 +1,14 @@
+---
+# Project Status
+| Date | Status |
+|:--:|:--|
+| 24/08/2021 | Humanitix integration is completed |
+| 19/06/2021 | User dashboard is completed |
+| 19/06/2021 | Admin dashboard is completed |
+| 19/06/2021 | Landing page is completed |
+| 19/06/2021 | Signup page is completed |
+| 19/06/2021 | Login page is completed |
+
 # Project Status as of 19 September 2021
 | Epic | Status | Backend | Frontend | UX/UI | Beta Release Readiness |
 |:--:|:--|:--|:--|:--|:--|:--|
