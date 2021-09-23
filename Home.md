@@ -1,4 +1,4 @@
-# Project Status as of 19 September 2021
+# Project Status as of 23 September 2021
 | Epic | Backend | Frontend | UX | UI |Interactive Design| Beta Release Readiness |
 |:--|:--|:--|:--|:--|:--|:--|
 | Epic 1 Customer Sign up/Sign in | 100% | 100% | 50% | 0% | 0% | 0% | 0% |
