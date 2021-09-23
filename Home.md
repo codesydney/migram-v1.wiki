@@ -3,14 +3,14 @@
 |:--|:--|:--|:--|:--|:--|:--|
 | Epic 1 Customer Sign up/Sign in | 100% | 100% | 50% | 0% | 0% | 0% | 100% |
 | Epic 2 Service Provider Sign up/Sign in | 100% | 100% | 50% | 0% | 0% | 0% | 100% | 
-| Epic 3 Customer Job Posting | 100% | 100% | 100% | 50% | 0% | 0% | 0% | 100% |   
-| Epic 4 Service Provider Quotation/Bidding | 100% | 100% | 0% | 100% |  
-| Epic 5 Customer Details Discussions/Job Acceptance/Cancellation | 0% | 0% | 0% | 0% |   
-| Epic 6 Service Provider Detailed Conversation/Job Acceptance/Cancellation | 0% | 0% | 0% | 0% |   
-| Epic 7 Customer Payment | 0% | 0% | 0% | 0% |   
-| Epic 8 Service Provider Detailed Conversation/Job Acceptance | 0% | 0% | 0% | 0% |   
-| Epic 9 Customer Job Completion/Cancellation/Feedback | 0% | 0% | 0% | 0% |   
-| Epic 10 Service Provider Confirmation of Completion/Cancellation/Feedback | 0% | 0% | 0% | 0% |   
+| Epic 3 Customer Job Posting | 100% | 100% | 0% | 0% | 0% | 0% | 100% |   
+| Epic 4 Service Provider Quotation/Bidding | 100% | 100% | 0% | 0% | 0% | 0% | 100% |   
+| Epic 5 Customer Details Discussions/Job Acceptance/Cancellation | 0% | 0% | 0% | 0% | 0% | 0% | 0% |   
+| Epic 6 Service Provider Detailed Conversation/Job Acceptance/Cancellation | 0% | 0% | 0% | 0% | 0% | 0% | 0% |     
+| Epic 7 Customer Payment | 0% | 0% | 0% | 0% | 0% | 0% | 0% |     
+| Epic 8 Service Provider Detailed Conversation/Job Acceptance | 0% | 0% | 0% | 0% | 0% | 0% | 0% |     
+| Epic 9 Customer Job Completion/Cancellation/Feedback | 0% | 0% | 0% | 0% | 0% | 0% | 0% |     
+| Epic 10 Service Provider Confirmation of Completion/Cancellation/Feedback | 0% | 0% | 0% | 0% | 0% | 0% | 0% |     
 
 ![migram](https://user-images.githubusercontent.com/7553347/123510617-ed1b0280-d6bf-11eb-849d-fd5dd996ce3a.png)
 
