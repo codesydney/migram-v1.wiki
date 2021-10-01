@@ -3,7 +3,7 @@
 |:--|:--|:--|:--|:--|:--|:--|
 | Epic 1 Customer Sign up/Sign in | 100% | 100% | 50% | 0% | 0% | 100% |
 | Epic 2 Service Provider Sign up/Sign in | 100% | 100% | 50% | 0% | 0% | 100% | 
-| Epic 3 Customer Job Posting | 100% | 100% | 0% | 25% | 0% | 100% |   
+| Epic 3 Customer Job Posting | 100% | 100% | 25% | 0% | 0% | 100% |   
 | Epic 4 Service Provider Quotation/Bidding | 100% | 100% | 0% | 0% | 0% | 100% |   
 | Epic 5 Customer Details Discussions/Job Acceptance/Cancellation | NA | NA | NA | NA | NA | NA |   
 | Epic 6 Service Provider Detailed Conversation/Job Acceptance/Cancellation | NA | NA | NA | NA | NA | NA |   
